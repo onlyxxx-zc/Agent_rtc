@@ -1,0 +1,26 @@
+.avatarWrap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border-radius: 30%;
+  overflow: hidden;
+  background: var(--cs-avatar-bg);
+  user-select: none;
+}
+
+.solid {
+  box-shadow: 0 3px 10px -2px rgba(36, 88, 214, 22%), 0 0 0 1px var(--cs-border-strong);
+}
+
+.soft {
+  box-shadow: 0 2px 8px -2px rgba(36, 88, 214, 15%), 0 0 0 1px var(--cs-accent-border);
+}
+
+.avatarImg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1.06);
+}

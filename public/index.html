@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#f3f4f7" />
+    <meta name="description" content="产品客服助手 - 智能对话与实时语音客服工作台" />
+    <link rel="icon" type="image/png" href="%PUBLIC_URL%/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <title>产品客服助手</title>
+    <script>
+      (function () {
+        try {
+          var saved = window.localStorage.getItem('smart_cs_theme');
+          var theme = saved === 'dark' || saved === 'light' ? saved : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute('content', theme === 'dark' ? '#0b0d12' : '#f3f4f7');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <noscript>请启用 JavaScript 以使用产品客服助手。</noscript>
+    <div id="root"></div>
+  </body>
+</html>

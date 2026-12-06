@@ -1,0 +1,59 @@
+.container {
+  background: var(--cs-bg-shell);
+  transition: background-color 0.22s ease;
+}
+
+.workspace {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  padding: 10px 10px 10px 0;
+  overflow: hidden;
+  background: var(--cs-bg-shell);
+}
+
+.workspaceMobile {
+  padding: 0;
+  background: var(--cs-bg-canvas);
+}
+
+.sidebarArea {
+  position: relative;
+  width: 280px;
+  flex-shrink: 0;
+  height: 100%;
+  transition: width 0.26s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.18s ease;
+  overflow: hidden;
+}
+
+.collapsed {
+  width: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.mainArea {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  background: var(--cs-bg-canvas);
+  border-radius: 18px;
+  box-shadow: var(--cs-canvas-shadow);
+  overflow: hidden;
+  transition: margin-left 0.26s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.22s ease,
+    box-shadow 0.22s ease;
+}
+
+.mainAreaExpanded {
+  margin-left: 10px;
+}
+
+.workspaceMobile .mainAreaExpanded {
+  margin-left: 0;
+  border-radius: 0;
+  box-shadow: none;
+}

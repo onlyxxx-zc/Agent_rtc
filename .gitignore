@@ -1,0 +1,89 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+.vscode
+# testing
+/coverage
+
+# production
+/build
+
+# misc
+.DS_Store
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.eslintcache
+
+/Server/node_modules
+/Server/log
+/log
+yarn.lock
+.eslintcache
+pnpm-lock.yaml
+dist/
+log/
+
+**/__pycache__
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+/server_python/scenes/
+
+# Local runtime data and tooling
+/debug/
+/data/*
+!/data/ecom-customer-service-synthetic/
+/data/ecom-customer-service-synthetic/*
+!/data/ecom-customer-service-synthetic/data.jsonl
+!/data/ecom-customer-service-synthetic/LICENSE
+!/data/ecom-customer-service-synthetic/LICENSE.txt
+!/data/ecom-customer-service-synthetic/README.md
+.workbuddy-ai/
+.pytest_cache/
+.rag-models/
+*.chroma/
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+*.log
+*.dump
+*.bak
+
+# Python
+*.pyc
+*.pyo
+*.egg-info/
+*.egg
+*.whl
+
+# Virtual environments
+**/.venv/
+**/venv/
+
+# uv lock files
+**/uv.lock
+
+# IDE
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db

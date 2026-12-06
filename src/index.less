@@ -1,0 +1,347 @@
+@import './theme.less';
+
+:root,
+:root[data-theme='light'] {
+  color-scheme: light;
+
+  --cs-font-sans: 'Plus Jakarta Sans', 'HarmonyOS Sans SC', 'PingFang SC', 'Hiragino Sans GB',
+    'MiSans', 'Microsoft YaHei UI', 'Microsoft YaHei', -apple-system, blinkmacsystemfont,
+    'Noto Sans SC', sans-serif;
+  --cs-font-mono: 'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Code', consolas,
+    monospace;
+
+  /* Porcelain Studio Palette */
+  --cs-bg-shell: #f3f4f7;
+  --cs-bg-sidebar: #f3f4f7;
+  --cs-bg-canvas: #fff;
+  --cs-bg-canvas-glow: rgba(36, 88, 214, 3.6%);
+  --cs-bg-canvas-voice-glow: rgba(16, 185, 129, 7%);
+  --cs-bg-subtle: #f4f5f8;
+  --cs-bg-hover: #eaedf2;
+  --cs-bg-active-row: #fff;
+  --cs-bg-elevated: #fff;
+  --cs-bg-elevated-hover: #f9fafc;
+  --cs-bg-glass: rgba(255, 255, 255, 84%);
+  --cs-bg-glass-strong: rgba(255, 255, 255, 92%);
+  --cs-bg-fade-edge: #fff;
+
+  /* Precision Hairlines */
+  --cs-border: rgba(17, 24, 39, 6.5%);
+  --cs-border-strong: rgba(17, 24, 39, 11.5%);
+  --cs-border-subtle: rgba(17, 24, 39, 4.5%);
+  --cs-highlight-top: rgba(255, 255, 255, 90%);
+
+  /* High-Contrast Studio Ink (WCAG AA compliant) */
+  --cs-text-primary: #111827;
+  --cs-text-secondary: #4b5563;
+  --cs-text-muted: #667085;
+  --cs-text-faint: #7c8596;
+
+  /* Unified Cobalt Accent System */
+  --cs-ink-btn: #111827;
+  --cs-ink-btn-hover: #1f2937;
+  --cs-accent: #2458d6;
+  --cs-accent-hover: #1d49b8;
+  --cs-accent-ink: #1e40af;
+  --cs-accent-soft: #eef4ff;
+  --cs-accent-soft-hover: #e1ebff;
+  --cs-accent-border: rgba(36, 88, 214, 22%);
+  --cs-accent-ring: rgba(36, 88, 214, 14%);
+
+  /* Message & Composer Material Tokens */
+  --cs-user-bubble-bg: linear-gradient(180deg, #2d65e8 0%, #2153cc 100%);
+  --cs-user-bubble-shadow: 0 4px 14px -4px rgba(33, 83, 204, 34%),
+    inset 0 1px 0 rgba(255, 255, 255, 22%);
+  --cs-assistant-bg: #f6f7fa;
+  --cs-assistant-border: rgba(17, 24, 39, 4.5%);
+  --cs-composer-bezel: rgba(17, 24, 39, 3.6%);
+  --cs-composer-bezel-border: rgba(17, 24, 39, 6%);
+  --cs-composer-bezel-focus: rgba(36, 88, 214, 5.5%);
+  --cs-composer-core: #fff;
+  --cs-composer-core-shadow: 0 10px 28px -12px rgba(17, 24, 39, 10%),
+    0 2px 6px rgba(17, 24, 39, 4%), inset 0 1px 0 #fff;
+  --cs-code-bg: rgba(17, 24, 39, 5.5%);
+  --cs-kbd-bg: rgba(17, 24, 39, 5%);
+  --cs-kbd-border: rgba(17, 24, 39, 10%);
+
+  /* Semantic Status */
+  --cs-voice-live: #10b981;
+  --cs-voice-live-ink: #047857;
+  --cs-voice-live-soft: #ecfdf5;
+  --cs-voice-live-border: rgba(16, 185, 129, 28%);
+  --cs-warn: #b45309;
+  --cs-warn-soft: #fffbeb;
+  --cs-warn-soft-hover: #fef3c7;
+  --cs-warn-border: rgba(217, 119, 6, 26%);
+  --cs-danger: #dc2626;
+  --cs-danger-hover: #b91c1c;
+  --cs-danger-soft: #fef2f2;
+  --cs-danger-border: rgba(220, 38, 38, 20%);
+
+  /* Diffused Ambient Shadows */
+  --cs-shadow-xs: 0 1px 2px rgba(17, 24, 39, 4.5%);
+  --cs-shadow-sm: 0 2px 8px -2px rgba(17, 24, 39, 6.5%), 0 1px 3px rgba(17, 24, 39, 3.5%);
+  --cs-shadow-md: 0 12px 32px -8px rgba(17, 24, 39, 9.5%), 0 2px 6px rgba(17, 24, 39, 4%);
+  --cs-shadow-lg: 0 20px 48px -12px rgba(17, 24, 39, 13%), 0 4px 12px rgba(17, 24, 39, 4.5%);
+  --cs-canvas-shadow: 0 4px 24px -6px rgba(17, 24, 39, 6.5%), 0 0 0 1px rgba(17, 24, 39, 6%);
+  --cs-header-scroll-shadow: 0 6px 20px -12px rgba(17, 24, 39, 12%);
+  --cs-scrollbar-thumb: rgba(17, 24, 39, 13%);
+  --cs-scrollbar-thumb-hover: rgba(17, 24, 39, 25%);
+  --cs-skeleton-base: rgba(17, 24, 39, 5%);
+  --cs-skeleton-shine: rgba(17, 24, 39, 9.5%);
+  --cs-backdrop: rgba(17, 24, 39, 32%);
+  --cs-avatar-bg: #edf2ff;
+  --cs-user-avatar-bg: #edf1f7;
+
+  /* Harmonize Arco Design Tokens */
+  --primary-1: 238, 244, 255;
+  --primary-2: 219, 234, 254;
+  --primary-3: 147, 197, 253;
+  --primary-4: 96, 165, 250;
+  --primary-5: 59, 130, 246;
+  --primary-6: 36, 88, 214;
+  --primary-7: 29, 73, 184;
+  --arcoblue-6: 36, 88, 214;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  /* Obsidian Studio Palette */
+  --cs-bg-shell: #0b0d12;
+  --cs-bg-sidebar: #0b0d12;
+  --cs-bg-canvas: #11151e;
+  --cs-bg-canvas-glow: rgba(76, 130, 251, 7.5%);
+  --cs-bg-canvas-voice-glow: rgba(16, 185, 129, 11%);
+  --cs-bg-subtle: rgba(255, 255, 255, 5%);
+  --cs-bg-hover: rgba(255, 255, 255, 8.5%);
+  --cs-bg-active-row: #181d2a;
+  --cs-bg-elevated: #171c28;
+  --cs-bg-elevated-hover: #1e2434;
+  --cs-bg-glass: rgba(17, 21, 30, 82%);
+  --cs-bg-glass-strong: rgba(21, 26, 38, 92%);
+  --cs-bg-fade-edge: #11151e;
+
+  /* Specular Dark Hairlines */
+  --cs-border: rgba(255, 255, 255, 7.5%);
+  --cs-border-strong: rgba(255, 255, 255, 13.5%);
+  --cs-border-subtle: rgba(255, 255, 255, 5%);
+  --cs-highlight-top: rgba(255, 255, 255, 8%);
+
+  /* Luminous Slate-White Ink */
+  --cs-text-primary: #f1f5f9;
+  --cs-text-secondary: #a5b0c4;
+  --cs-text-muted: #8491a7;
+  --cs-text-faint: #6f7c92;
+
+  /* Refined Cobalt Accent for Dark Mode */
+  --cs-ink-btn: #f1f5f9;
+  --cs-ink-btn-hover: #fff;
+  --cs-accent: #4c82fb;
+  --cs-accent-hover: #6495ff;
+  --cs-accent-ink: #93b8ff;
+  --cs-accent-soft: rgba(76, 130, 251, 14%);
+  --cs-accent-soft-hover: rgba(76, 130, 251, 22%);
+  --cs-accent-border: rgba(76, 130, 251, 34%);
+  --cs-accent-ring: rgba(76, 130, 251, 22%);
+
+  /* Dark Material Tokens */
+  --cs-user-bubble-bg: linear-gradient(180deg, #3c72ef 0%, #2b5bd4 100%);
+  --cs-user-bubble-shadow: 0 6px 18px -4px rgba(17, 36, 94, 55%),
+    inset 0 1px 0 rgba(255, 255, 255, 22%);
+  --cs-assistant-bg: rgba(255, 255, 255, 3.8%);
+  --cs-assistant-border: rgba(255, 255, 255, 6.5%);
+  --cs-composer-bezel: rgba(255, 255, 255, 4%);
+  --cs-composer-bezel-border: rgba(255, 255, 255, 8%);
+  --cs-composer-bezel-focus: rgba(76, 130, 251, 12%);
+  --cs-composer-core: #161b26;
+  --cs-composer-core-shadow: 0 14px 36px -12px rgba(0, 0, 0, 52%),
+    0 2px 8px rgba(0, 0, 0, 30%), inset 0 1px 0 rgba(255, 255, 255, 7%);
+  --cs-code-bg: rgba(255, 255, 255, 8%);
+  --cs-kbd-bg: rgba(255, 255, 255, 7%);
+  --cs-kbd-border: rgba(255, 255, 255, 12%);
+
+  /* Semantic Status (Dark) */
+  --cs-voice-live: #34d399;
+  --cs-voice-live-ink: #6ee7b7;
+  --cs-voice-live-soft: rgba(16, 185, 129, 14%);
+  --cs-voice-live-border: rgba(52, 211, 153, 30%);
+  --cs-warn: #fbbf24;
+  --cs-warn-soft: rgba(245, 158, 11, 14%);
+  --cs-warn-soft-hover: rgba(245, 158, 11, 22%);
+  --cs-warn-border: rgba(251, 191, 36, 28%);
+  --cs-danger: #f87171;
+  --cs-danger-hover: #ef4444;
+  --cs-danger-soft: rgba(239, 68, 68, 14%);
+  --cs-danger-border: rgba(248, 113, 113, 28%);
+
+  /* Deep Ambient Shadows */
+  --cs-shadow-xs: 0 1px 2px rgba(0, 0, 0, 30%);
+  --cs-shadow-sm: 0 4px 12px -2px rgba(0, 0, 0, 38%), 0 1px 3px rgba(0, 0, 0, 24%);
+  --cs-shadow-md: 0 16px 36px -10px rgba(0, 0, 0, 52%), 0 4px 10px rgba(0, 0, 0, 28%);
+  --cs-shadow-lg: 0 24px 56px -12px rgba(0, 0, 0, 64%), 0 6px 16px rgba(0, 0, 0, 34%);
+  --cs-canvas-shadow: 0 12px 40px -10px rgba(0, 0, 0, 55%), 0 0 0 1px rgba(255, 255, 255, 7%);
+  --cs-header-scroll-shadow: 0 8px 24px -10px rgba(0, 0, 0, 48%);
+  --cs-scrollbar-thumb: rgba(255, 255, 255, 14%);
+  --cs-scrollbar-thumb-hover: rgba(255, 255, 255, 26%);
+  --cs-skeleton-base: rgba(255, 255, 255, 5%);
+  --cs-skeleton-shine: rgba(255, 255, 255, 10%);
+  --cs-backdrop: rgba(3, 6, 12, 62%);
+  --cs-avatar-bg: #1e2638;
+  --cs-user-avatar-bg: #202736;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  overflow: hidden;
+  width: 100% !important;
+  background-color: var(--cs-bg-shell);
+  color: var(--cs-text-primary);
+  font-family: var(--cs-font-sans);
+  font-size: 14px;
+  line-height: 1.5;
+  font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+  text-rendering: optimizelegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  caret-color: var(--cs-accent);
+  transition: background-color 0.22s ease, color 0.22s ease;
+
+  ::selection {
+    background: var(--cs-accent-ring);
+    color: var(--cs-text-primary);
+  }
+
+  img {
+    -webkit-user-drag: none;
+    user-select: none;
+  }
+
+  a {
+    text-decoration: none;
+    color: inherit;
+  }
+
+  button,
+  input,
+  textarea {
+    font-family: inherit;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--cs-accent);
+    outline-offset: 2px;
+  }
+}
+
+/* Global Overhaul of Arco Popups, Dropdowns, Tooltips & Toasts */
+.arco-dropdown-menu {
+  padding: 6px !important;
+  border: 0 !important;
+  border-radius: 14px !important;
+  background: var(--cs-bg-elevated) !important;
+  box-shadow: var(--cs-shadow-lg), 0 0 0 1px var(--cs-border-strong) !important;
+  min-width: 144px;
+}
+
+.arco-dropdown-menu-item {
+  border-radius: 9px !important;
+  padding: 0 10px !important;
+  height: 34px !important;
+  line-height: 34px !important;
+  font-size: 13px !important;
+  color: var(--cs-text-primary) !important;
+  background: transparent !important;
+  display: flex !important;
+  align-items: center !important;
+  transition: background-color 0.14s ease, color 0.14s ease !important;
+}
+
+.arco-dropdown-menu-item:hover {
+  background: var(--cs-bg-subtle) !important;
+}
+
+.arco-tooltip-content {
+  border-radius: 9px !important;
+  background: #111827 !important;
+  color: #f8fafc !important;
+  font-size: 12px !important;
+  padding: 5px 10px !important;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 26%) !important;
+}
+
+:root[data-theme='dark'] .arco-tooltip-content {
+  background: #22293a !important;
+  color: #f1f5f9 !important;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 50%), 0 0 0 1px rgba(255, 255, 255, 10%) !important;
+}
+
+.arco-tooltip-arrow {
+  background: #111827 !important;
+}
+
+:root[data-theme='dark'] .arco-tooltip-arrow {
+  background: #22293a !important;
+}
+
+.arco-message {
+  border-radius: 12px !important;
+  border: 0 !important;
+  padding: 10px 16px !important;
+  background: var(--cs-bg-elevated) !important;
+  color: var(--cs-text-primary) !important;
+  box-shadow: var(--cs-shadow-md), 0 0 0 1px var(--cs-border-strong) !important;
+  font-size: 13.5px !important;
+}
+
+.arco-message-content {
+  color: var(--cs-text-primary) !important;
+}
+
+.arco-drawer {
+  background: var(--cs-bg-shell) !important;
+  box-shadow: var(--cs-shadow-lg) !important;
+}
+
+.arco-drawer-mask {
+  background: var(--cs-backdrop) !important;
+  backdrop-filter: blur(6px);
+}
+
+@keyframes glow {
+  0% {
+    opacity: 1;
+  }
+
+  40% {
+    opacity: 0.7;
+  }
+
+  100% {
+    opacity: 0.3;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
